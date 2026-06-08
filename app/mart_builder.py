@@ -236,6 +236,27 @@ def overview_html(data: dict[str, Any]) -> str:
         </table>
       </div>
     </section>
+    <section class="section">
+      <div class="sh"><h2>Board questions this answers</h2><div class="note">exposure · spend · story</div></div>
+      <div class="cards">
+        <div class="card"><div class="eyebrow">exposure</div><h3>Which programs cannot support their stated outcomes yet?</h3><p>Coverage scores, missing artifacts, and delivery risk show where the organization is exposed to thin board narrative, weak evaluator proof, or funder follow-up risk.</p></div>
+        <div class="card"><div class="eyebrow">savings</div><h3>Where is reporting effort being rebuilt every cycle?</h3><p>The ledger keeps cohort evidence, evaluator notes, board packets, and finance-safe narrative in one lane so program teams stop recreating the same proof in deck comments.</p></div>
+        <div class="card"><div class="eyebrow">investment</div><h3>Which outcome system deserves the next operating investment?</h3><p>High-risk programs show whether data collection, evaluation support, program instrumentation, or board-packet production should get the next automation pass.</p></div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="sh"><h2>Evidence model</h2><div class="note">signal · proof · decision</div></div>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Signal</th><th>Owner</th><th>Required proof</th><th>Decision supported</th></tr></thead>
+          <tbody>
+            <tr><td><b>Cohort coverage</b></td><td>Program Operations</td><td>Participant cohort, measurement window, inclusion rule, evidence owner</td><td>Advance board packet or require data repair</td></tr>
+            <tr><td><b>Outcome artifact completeness</b></td><td>Impact Analytics</td><td>Metric definition, evaluator note, source artifact, variance explanation</td><td>Use, caveat, or block outcome claim</td></tr>
+            <tr><td><b>Delivery risk</b></td><td>Program Lead</td><td>Milestone status, intervention owner, next review date, funder narrative</td><td>Invest, contain, or reframe the program story</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
     <section class="quote">
       <div class="lbl">why this matters</div>
       <div class="q">Kinetic Gain Embedded tie-back: this repo proves the portfolio can ship nonprofit outcome-proof surfaces where cohort evidence, board packets, evaluator narrative, and delivery risk stay inspectable in one lane instead of fragmenting across programs, operations, and finance.</div>
