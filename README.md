@@ -8,6 +8,31 @@ Nonprofit operator surface for program outcome proof, board packets, evaluator n
 - modeled programs, partners, outcome packets, and review cycles that surface missing artifacts before narrative drift spreads
 - a crawlable static custom-domain surface published from the same evidence-ledger output
 
+## Product depth
+
+Program Outcome Proof Ledger turns impact claims into a board-readable evidence packet. It gives program, finance, development, evaluation, and executive stakeholders one shared view of outcome proof before missing artifacts, evaluator holds, cohort ambiguity, or delivery risk weaken the story told to boards, funders, and partners.
+
+The surface is designed for both non-technical and technical readers:
+
+- leaders see which programs are exposed, what evidence is missing, and where the next narrative risk sits
+- operators see the workflow from program lane to outcome gap to impact posture
+- technical reviewers see the data contract behind the ledger: programs, funding partners, outcome packets, review cycles, and derived impact marts
+- GTM readers get a clear value story around stronger outcome proof, less deck rework, and cleaner investor or funder reporting
+
+## What these repos have in common
+
+This repo follows the Kinetic Gain control-plane pattern: convert a fragmented operating lane into a board-readable decision surface with risk, owner, proof, and next action in the same artifact.
+
+- The public demo uses representative local data, not live funder, donor, beneficiary, credential, or production records.
+- The page connects business impact with implementation proof so it does not read like a generic landing page.
+- The generated site, JSON output, screenshots, tests, docs, and custom-domain rail all ship from the same repo.
+
+## Operating workflow
+
+1. Model the programs: load synthetic programs, partners, cohort proof, outcome artifacts, and review cycles into SQLite.
+2. Score the posture: compute coverage, missing artifacts, evaluator holds, and delivery risk in local marts.
+3. Route the story: publish a static outcome ledger showing what to use, caveat, repair, or escalate.
+
 ## Routes
 
 - `/`
